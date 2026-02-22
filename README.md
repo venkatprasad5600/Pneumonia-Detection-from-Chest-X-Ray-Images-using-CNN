@@ -57,7 +57,7 @@ NORMAL → Confidence: 0.52
 
 # Observations
 
-Transfer learning significantly reduces training time.
-Model performs well on clear pneumonia cases.
-Borderline cases show lower confidence.
-Possible class imbalance impact.
+1) Transfer learning significantly reduces training time.
+2) Model performs well on clear pneumonia cases.
+3) Borderline cases show lower confidence.
+4) Possible class imbalance impact.
